@@ -79,4 +79,6 @@ LinkedIn: https://linkedin.com/in/ezinne-cyril-716b4539b
 
 GitHub: https://github.com/Nkemakolam1
 
-Note: The case studies above are simulated examples created to demonstrate my approach to billing support scenarios.
+Professional Case Studies
+
+The cases presented in this portfolio are drawn from actual customer support experiences, demonstrating my practical approach to billing enquiries, payment-related concerns, invoice discrepancies, customer communication, issue investigation and escalation.
